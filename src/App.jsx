@@ -1,11 +1,28 @@
-import "./App.css";
+import { Routes, Route, Link } from 'react-router-dom';
+import Home from './pages/Home/Home';
+import Guestbook from './pages/Guestbook/Guestbook';
+
 
 function App() {
   return (
-    <>
-      <h1>Countries App</h1>
-    </>
+    <div>
+      <nav>
+        <ul>
+          <li>
+            <Link to="/">Home</Link>
+          </li>
+          <li>
+            <Link to="/guestbook">Guestbook</Link>
+          </li>
+        </ul>
+      </nav>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/guestbook" element={<Guestbook />} />
+      </Routes>
+    </div>
   );
 }
 
 export default App;
+
