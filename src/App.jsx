@@ -9,7 +9,7 @@ function App() {
       <nav>
         <ul>
           <li>
-            <Link to="/">Home</Link>
+            <Link to="/">Where in the world?</Link>
           </li>
           <li>
             <Link to="/guestbook">Guestbook</Link>
